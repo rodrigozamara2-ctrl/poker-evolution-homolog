@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "RZ PokerLab — Homologação",
-  "short_name": "RZ Homolog",
+  "name": "RZ PokerLab",
+  "short_name": "RZ PokerLab",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

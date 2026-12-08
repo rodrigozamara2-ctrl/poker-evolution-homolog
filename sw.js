@@ -1,4 +1,4 @@
-// RZ PokerLab 6.8.0-rc8 RC7 revisão interna 4 — online-first, no authenticated caching.
+// RZ PokerLab 6.8.0-rc9 — online-first, no authenticated caching.
 self.addEventListener('message', e => {if(e.data==='SKIP_WAITING') e.waitUntil(self.skipWaiting());});
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
